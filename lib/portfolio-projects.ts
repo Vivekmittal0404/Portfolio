@@ -15,6 +15,25 @@ export type PortfolioProject = {
 export const initialProjects: PortfolioProject[] = [
   {
     number: "01",
+    title: "JuiceWala",
+    year: "2026",
+    description:
+      "A modern e-commerce platform and online storefront for 100% raw, cold-pressed juices and wellness shakes with direct-to-consumer delivery.",
+    technologies: [
+      "Next.js",
+      "React.js",
+      "Tailwind CSS",
+      "Node.js",
+      "E-commerce",
+    ],
+    image: "/Project-image/JuiceWala.png",
+    github: "https://github.com/Vivekmittal0404/greenJuice",
+    demo: "https://www.juicewala.shop/",
+    featured: true,
+    displayOrder: 0,
+  },
+  {
+    number: "02",
     title: "ElectroHub",
     year: "2026",
     description:
@@ -33,10 +52,10 @@ export const initialProjects: PortfolioProject[] = [
       "https://github.com/Vivekmittal0404/Electrohub-An-Ecommerce-web-application",
     demo: "https://electrohub-taupe.vercel.app/",
     featured: true,
-    displayOrder: 0,
+    displayOrder: 1,
   },
   {
-    number: "02",
+    number: "03",
     title: "Movie Relationship Explorer",
     year: "2026",
     description:
@@ -54,10 +73,10 @@ export const initialProjects: PortfolioProject[] = [
     github: "https://github.com/Vivekmittal0404/Movie-Relationship-Explorer",
     demo: "https://movie-relationship-explorer-frontend.onrender.com/",
     featured: true,
-    displayOrder: 1,
+    displayOrder: 2,
   },
   {
-    number: "03",
+    number: "04",
     title: "BlackCoffer Dashboard",
     year: "2026",
     description:
@@ -75,6 +94,6 @@ export const initialProjects: PortfolioProject[] = [
     github: "https://github.com/Vivekmittal0404/blackcoffer_dashboard",
     demo: "https://blackcoffer-dashboard-liard.vercel.app/",
     featured: true,
-    displayOrder: 2,
+    displayOrder: 3,
   },
 ];
