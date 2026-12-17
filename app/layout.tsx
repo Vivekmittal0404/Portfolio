@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import PortfolioTracker from "@/components/PortfolioTracker";
 import ScreenProtection from "@/components/ScreenProtection";
 import ScrollToTopOnRefresh from "@/components/ScrollToTopOnRefresh";
+import CursorTrail from "@/components/CursorTrail";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -72,6 +73,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <PortfolioTracker />
         <ScreenProtection />
         <ScrollToTopOnRefresh />
+        <CursorTrail />
         {children}
       </body>
     </html>
