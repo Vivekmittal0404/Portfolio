@@ -345,9 +345,90 @@ body {
 #skills,
 #projects,
 #journey,
+#certifications,
 #testimonials {
   content-visibility: auto;
   contain-intrinsic-size: 1px 700px;
+}
+
+/* =========================================================
+   CERTIFICATIONS ENTRANCE & FOIL SHIMMER ANIMATIONS
+   ========================================================= */
+
+@keyframes cert-card-reveal {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.cert-card-enter {
+  animation: cert-card-reveal 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cert-foil-sheen-layer {
+  position: absolute;
+  top: -40%;
+  left: -75%;
+  width: 45%;
+  height: 180%;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.08) 45%,
+    rgba(96, 165, 250, 0.14) 50%,
+    rgba(255, 255, 255, 0.08) 55%,
+    transparent 80%
+  );
+  transform: rotate(22deg);
+  transition: left 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.group:hover .cert-foil-sheen-layer {
+  left: 135%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cert-card-enter {
+    animation: none;
+  }
+  .cert-foil-sheen-layer {
+    display: none;
+  }
+}
+
+/* =========================================================
+   CONTENT & SCREEN CAPTURE DETERRENTS
+   ========================================================= */
+
+html.content-protected,
+html.content-protected body {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+html.content-protected input,
+html.content-protected textarea,
+html.content-protected [contenteditable="true"] {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+html.content-protected img {
+  -webkit-user-drag: none;
+}
+
+@media print {
+  body {
+    display: none !important;
+  }
 }
 
 /* =========================================================

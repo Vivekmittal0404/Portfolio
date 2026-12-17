@@ -55,6 +55,13 @@ export default function Navbar() {
           </a>
 
           <a
+            href="#certifications"
+            className="relative text-gray-300 transition-colors duration-300 hover:text-white after:absolute after:-bottom-2 after:left-0 after:h-px after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full"
+          >
+            Certifications
+          </a>
+
+          <a
             href="#testimonials"
             className="relative text-gray-300 transition-colors duration-300 hover:text-white after:absolute after:-bottom-2 after:left-0 after:h-px after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full"
           >
@@ -131,6 +138,14 @@ export default function Navbar() {
               className="border-b border-white/5 py-4 text-gray-300 transition-colors duration-300 hover:text-white"
             >
               Journey
+            </a>
+
+            <a
+              href="#certifications"
+              onClick={closeMenu}
+              className="border-b border-white/5 py-4 text-gray-300 transition-colors duration-300 hover:text-white"
+            >
+              Certifications
             </a>
 
             <a

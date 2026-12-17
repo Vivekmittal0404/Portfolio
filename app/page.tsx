@@ -4,6 +4,7 @@ import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import Journey from "@/components/Journey";
+import Certifications from "@/components/Certifications";
 import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/contact";
 import Footer from "@/components/Footer";
@@ -29,6 +30,9 @@ export default function Home() {
       </ScrollReveal>
       <ScrollReveal variant="card" duration={420}>
         <Journey />
+      </ScrollReveal>
+      <ScrollReveal variant="card" duration={420}>
+        <Certifications />
       </ScrollReveal>
       <ScrollReveal variant="card" duration={420}>
         <Testimonials />

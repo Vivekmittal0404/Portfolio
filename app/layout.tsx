@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import PortfolioTracker from "@/components/PortfolioTracker";
+import ScreenProtection from "@/components/ScreenProtection";
+import ScrollToTopOnRefresh from "@/components/ScrollToTopOnRefresh";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -62,7 +64,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
 
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `if(!location.pathname.startsWith("/admin")){if("scrollRestoration" in history){history.scrollRestoration="manual";}if(location.hash){history.replaceState(null,"",location.pathname+location.search);}window.scrollTo(0,0);}`,
+          }}
+        />
         <PortfolioTracker />
+        <ScreenProtection />
+        <ScrollToTopOnRefresh />
         {children}
       </body>
     </html>
